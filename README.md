@@ -1,4 +1,6 @@
-# Smart Assistive Goggles 🏆 VITSIH TOP 30
+# Smart Assistive Goggles
+
+🏅 **Top 30 teams: VIT Chennai's internal hackathon for Smart India Hackathon 2025**
 
 A voice-driven vision assistant for visually impaired users. A camera on the goggles runs **YOLOv8** object detection in real time; the user asks *"Where is my bottle?"* and hears back how far away it is and in which direction.
 
@@ -44,6 +46,7 @@ The YOLOv8 weights (`yolov8n.pt`) download automatically on the first run. Press
 - Speech recognition (Google Web Speech) and gTTS need an internet connection.
 - For accurate distances, calibrate `FOCAL_LENGTH` and `CAMERA_HORIZONTAL_FOV` for your camera.
 
-## Team
 
-Built by me in VITSIH Hackathon of VIT CHENNAI to get selected for SIH FINALE 2025
+## Background
+
+I built this for VIT Chennai's internal hackathon for Smart India Hackathon 2025. Our team placed in the **top 30**, which qualified us to apply to SIH 2025 from VIT Chennai. (We went on to win the SIH 2025 Grand Finale with a separate project, for problem statement 22147.)
