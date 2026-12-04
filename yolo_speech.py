@@ -14,7 +14,7 @@ pygame.mixer.init()
 device = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Using device: {device}")
 
-model = YOLO(r"C:\Users\sansk\yolov8n.pt")
+model = YOLO("yolov8n.pt")
 
 speech_lock = threading.Lock()
 
