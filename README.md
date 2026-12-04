@@ -49,4 +49,4 @@ The YOLOv8 weights (`yolov8n.pt`) download automatically on the first run. Press
 
 ## Background
 
-I built this for VIT Chennai's internal hackathon for Smart India Hackathon 2025. Our team placed in the **top 30**, which qualified us to apply to SIH 2025 from VIT Chennai. (We went on to win the SIH 2025 Grand Finale with a separate project, for problem statement 22147.)
+I built this for VIT Chennai's internal hackathon for Smart India Hackathon 2025. Our team placed in the **top 30**, which qualified us to apply to SIH 2025 from VIT Chennai. (We went on to win the SIH 2025 Grand Finale with a separate project, for problem statement 25147.)
